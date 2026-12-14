@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#151515">
+    <title>Mon Inventaire</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">MON INVENTAIRE</div>
+        <div class="subtitle">Gestion de mes articles</div>
+    </header>
+
+    <main>
+        <section class="dashboard">
+            <p>ARTICLES EN STOCK</p>
+            <h1 id="totalStock">0</h1>
+            <span>Unités dans mon inventaire</span>
+        </section>
+
+        <section class="actions">
+            <button id="openScanner" class="primary">
+                Scanner un code-barres
+            </button>
+            <button id="manualAdd" class="secondary">
+                Ajouter manuellement
+            </button>
+        </section>
+
+        <section id="scannerSection" hidden>
+            <h2>Scanner un article</h2>
+            <div id="reader"></div>
+            <button id="closeScanner" class="secondary">
+                Fermer le scanner
+            </button>
+        </section>
+
+        <section class="inventory">
+            <div class="section-title">
+                <h2>Mon inventaire</h2>
+                <span id="itemCount">0 articles</span>
+            </div>
+
+            <input
+                type="search"
+                id="search"
+                placeholder="Rechercher un article..."
+            >
+
+            <div id="inventoryList">
+                <p class="empty">Ton inventaire est vide.</p>
+            </div>
+        </section>
+    </main>
+
+    <nav>
+        <span>⌂ Accueil</span>
+        <span>▦ Inventaire</span>
+        <span>▣ Scanner</span>
+    </nav>
+
+    <script src="https://unpkg.com/html5-qrcode"></script>
+    <script src="app.js"></script>
+
+</body>
+</html>
